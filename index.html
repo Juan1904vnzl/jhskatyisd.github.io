@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JP</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #141414;
+      color: white;
+    }
+
+    h2 {
+      margin-left: 20px;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      display: flex;
+      align-items: center;
+      padding: 15px 20px;
+      background: black;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    /* ROWS */
+    .row {
+      display: flex;
+      overflow-x: auto;
+      padding: 20px;
+      gap: 15px;
+    }
+
+    .card {
+      min-width: 150px;
+      height: 90px;
+      background: #222;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.1);
+      background: #333;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- PASSWORD -->
+<script>
+let pass = prompt("Enter Password:");
+if(pass !== "1904"){
+  document.body.innerHTML = "<h1>Access Denied</h1>";
+}
+</script>
+
+<div class="navbar">JP</div>
+
+<!-- GAMES -->
+<h2>🎮 Games</h2>
+<div class="row">
+  <div class="card" onclick="openApp('https://poki.com')">Poki</div>
+  <div class="card" onclick="openApp('https://coolmathgames.com')">CoolMath</div>
+</div>
+
+<!-- APPS -->
+<h2>📱 Apps</h2>
+<div class="row">
+  <div class="card" onclick="openApp('https://chat.openai.com')">ChatGPT</div>
+  <div class="card" onclick="openApp('https://youtube.com')">YouTube</div>
+</div>
+
+<!-- WATCH -->
+<h2>🎬 Watch</h2>
+<div class="row">
+  <div class="card" onclick="alert('Add your streaming links later')">Coming Soon</div>
+</div>
+
+<script>
+function openApp(url){
+  window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
